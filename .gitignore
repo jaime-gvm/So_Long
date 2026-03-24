@@ -1,0 +1,9 @@
+so_long
+srcs/*.o
+libft/*.o
+libft/libft.a
+libft/main.c
+printf/*.o
+printf/libftprintf.a
+mlx_linux/*.o
+mlx_linux/*.a
